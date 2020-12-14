@@ -1,0 +1,1 @@
+# QFsolution - 适用于AndroidQ的文件操作解决方案
