@@ -6,3 +6,5 @@
 [3.文件操作](https://github.com/iDeMonnnnnn/QFsolution/wiki/3.%E6%96%87%E4%BB%B6%E6%93%8D%E4%BD%9C)  
 
 [4.Uri转File](https://github.com/iDeMonnnnnn/QFsolution/wiki/4.Uri%E8%BD%ACFile)
+
+[5.其他](https://github.com/iDeMonnnnnn/QFsolution/wiki/5.%E5%85%B6%E4%BB%96)
