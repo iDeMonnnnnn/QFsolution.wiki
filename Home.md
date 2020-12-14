@@ -8,3 +8,6 @@
 [4.Uri转File](https://github.com/iDeMonnnnnn/QFsolution/wiki/4.Uri%E8%BD%ACFile)
 
 [5.其他](https://github.com/iDeMonnnnnn/QFsolution/wiki/5.%E5%85%B6%E4%BB%96)
+
+
+本库的核心代码[QFileExt](https://github.com/iDeMonnnnnn/QFsolution/blob/master/solution/src/main/java/com/demon/qfsolution/utils/QFileExt.kt)
